@@ -1,5 +1,6 @@
+let prezzo = prompt("Inserisci il prezzo");
+prezzo = Number(prezzo);
 
-let prezzo = 100;
 const tessera = prompt("hai la tessera fedeltà?");
 
 if (tessera === "si") {
