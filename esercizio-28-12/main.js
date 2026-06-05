@@ -4,7 +4,7 @@ console.log("test")
 const x = Math.floor(Math.random() * 100) + 1;
 let y;
 
-console.log(x);
+//console.log(x);
 
 
 while (y !== x) {
